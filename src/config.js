@@ -23,4 +23,4 @@ export const MONITOR_AUTHORIZED_USERNAMES = ["barronh", "mclovin111.", "joshua66
 export const MONITOR_AUTHORIZED_ROLE_IDS = ["1106560581835706428", "940967920459198495"];
 
 // Authorized Discord usernames for the Ranked screen
-export const RANKED_AUTHORIZED_USERNAMES = ["joshua667746", "doppelsolna", "jaeger_007.", "andreaslubitz.", "grimescene", "barronh", "mclovin111.", "chieftishomingo", "_m0s_", "deityofdeath", "the7apples", "theonlybaus", "igorgrego", "furyau"];
+export const RANKED_AUTHORIZED_USERNAMES = ["joshua667746", "doppelsolna", "jaeger_007.", "andreaslubitz.", "grimescene", "barronh", "mclovin111.", "chieftishomingo", "_m0s_", "deityofdeath", "the7apples", "theonlybaus", "igorgrego", "furyau", "enki_"];
